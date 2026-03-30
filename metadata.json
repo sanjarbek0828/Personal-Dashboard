@@ -1,0 +1,5 @@
+{
+  "name": "Personal Dashboard",
+  "description": "A modern personal dashboard with PWA functionality.",
+  "requestFramePermissions": []
+}
